@@ -13,3 +13,7 @@
 ## 5. just open it, will auto setup
 
 ![image](https://github.com/lomolomo2/build-win64-mxe/assets/124758713/1d998c20-a516-4fe2-bccd-5750ce2b60fb)
+
+## 6. Windows disk will auto be mounted into /mnt/, see the pic:
+
+![image](https://github.com/lomolomo2/build-win64-mxe/assets/124758713/9deb77cd-d269-44dd-b686-7aed0b603f43)
